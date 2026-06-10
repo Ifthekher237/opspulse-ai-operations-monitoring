@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pydantic
+python-dotenv
+redis
+numpy
+pandas
+scikit-learn
+streamlit
+plotly
+requests
+pytest
+httpx
